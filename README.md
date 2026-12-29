@@ -29,6 +29,8 @@ FynxPass Legacy splits the key of a sealed archive into printed shares, of which
 
 That promise is only worth something if you can check it. So the tool is small, has no dependencies, never touches the network, and is yours to read, build and keep.
 
+FynxPass and this tool are made by [iFynx](https://ifynx.com/blog/what-is-ifynx/), a software studio from Gaza, Palestine. More about the app: [ifynx.com/fynxpass](https://ifynx.com/fynxpass/).
+
 | | |
 |---|---|
 | **Offline** | The code never opens a socket, a URL or a connection. It reads only the files you name and writes only to standard output. |
@@ -112,6 +114,8 @@ The vectors in `Tests/RecoverKitTests/Vectors` were written by the FynxPass app'
 <b>fynxpass-recover</b> أداة مفتوحة المصدر تعمل بلا إنترنت، تفتح أرشيف الوصية من FynxPass (ملف <code>.fpx</code>) بالحصص المطبوعة، من دون تطبيق FynxPass ومن دون حساب أو شبكة.
 
 ميزة «الوصية» في FynxPass تقسّم مفتاح الأرشيف المختوم إلى حصص مطبوعة، ويكفي عدد محدّد منها لفتحه. فإن لم يكن FynxPass متاحاً يوماً لمن اخترتهم، يستطيعون فتح ما تركته لهم بهذه الأداة وبعدد كافٍ من الحصص.
+
+FynxPass وهذه الأداة من تطوير <a href="https://ifynx.com/ar/blog/what-is-ifynx/">آيفينيكس (iFynx)</a>، استوديو برمجيات من غزة، فلسطين. صفحة التطبيق بالعربية: <a href="https://ifynx.com/fynxpass/ar/">ifynx.com/fynxpass/ar</a>.
 
 <b>ما تحتاجه</b>
 
